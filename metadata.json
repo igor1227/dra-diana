@@ -1,0 +1,6 @@
+{
+  "name": "Dra. Diana Aarão — Lentes em Resina",
+  "description": "Landing page da Dra. Diana Aarão, cirurgiã-dentista especialista em lentes em resina e planejamento estético personalizado do sorriso em Belo Horizonte/MG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
